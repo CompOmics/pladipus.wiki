@@ -16,3 +16,5 @@ Recent efforts to reveal the “Human Proteome” have caused the field of prote
 The Platform for Distributed Proteomics Software (Pladipus) was developed in response to these challenges. Pladipus is a cheap and accessible grid based computing framework that enables the entire proteomics community to perform large scale reprocessing of public proteomics datasets. It is able to incorporate existing, idle hardware into the processing network, dramatically reducing both the cost and maintenance required. This technical report discusses the deployment of Pladipus as a cluster based database search tool, its unique ability for custom processing and the applied usages at the CompOmics group.  
 
 ----
+
+<font colour="grey">The pladipus logo was created by Elodie Adam (elodie.adam@hotmail.be)</font>
