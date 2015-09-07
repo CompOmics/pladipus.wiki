@@ -5,7 +5,6 @@ They can also be changed manually, for example when a headless install is requir
 * [Pladipus settings](#Pladipus-settings)
 * [Advanced settings](#activemq-settings)
 
-----
 ## Pladipus settings
 The configuration file can be found and edited at $USER_HOME/.compomics/pladipus/config/network.properties<br>
 <ul>
@@ -30,29 +29,30 @@ The configuration file can be found and edited at $USER_HOME/.compomics/pladipus
     </table><br>
 </ul>
 
-----
 ## Changing default activeMQ settings
 
 This file can be found at $USER_HOME/.compomics/pladipus/activeMQ/apache-activemq-5.11.1/conf/activemq.xml, however, all changes made to this configuration have to be made in the [Pladipus Settings](#pladipus-settings) as well<br>
 
 
-<br><b>Do only edit these parameters in case the ports are already in use!!!</b><br>
+<br><b><font color="red">Do only edit these parameters in case the ports are already in use!!!</font></b><br>
 
-* Changing the ActiveMQ port for queues
-    1. Locate the following XML-entry in the config file :<br> 
+<h3> Changing the ActiveMQ port for queues </h3>
+
 <pre>
+ 1. Locate the following XML-entry in the config file :<br> 
         &lt;transportConnectors&gt;<br>
             &lt;transportConnector name="openwire" uri="tcp://localhost:<font color="red">3389</font>?jms.prefetchPolicy.queuePrefetch=1"/&gt;<br>
         &lt;/transportConnectors&gt;<br>
+ 2. replace <font color="red">3389</font> with the new, available and open port of your choice 
 </pre>
-    2. replace <font color="red">3389</font> with the new, available and open port of your choice 
 
-* Changing the ActiveMQ port for the jmx management console
-    1. Locate the following XML-entry in the config file :<br> 
+
+<h3> Changing the ActiveMQ port for the jmx management console </h3>
 <pre>
+    1. Locate the following XML-entry in the config file :<br> 
         &lt;managementContext&gt;<br> 
             &lt;managementContext connectorPort="<font color="red">1099</font>" createConnector="true"/&gt;<br> 
         &lt;/managementContext&gt;<br> 
+    2. Replace <font color="red">1099</font> with the new, available and open port of your choice 
 </pre>
-    2. replace <font color="red">1099</font> with the new, available and open port of your choice 
-----
+
