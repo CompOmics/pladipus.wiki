@@ -6,7 +6,9 @@ They can also be changed manually, for example when a headless install is requir
 * [Advanced settings](#activemq-settings)
 
 ## Pladipus settings
-The configuration file can be found and edited at $USER_HOME/.compomics/pladipus/config/network.properties<br>
+
+The configuration file can be found and edited at <br><br>$USER_HOME/.compomics/pladipus/config/network.properties<br><br>
+
 <ul>
     <table border="1">
         <tr><th></th><th>Database Settings</th><th></th></tr>
