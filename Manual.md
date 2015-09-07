@@ -62,6 +62,17 @@ This functionality is only intended to add a new process to a run. A dialog appe
 * Another option is to load a template XML file and a configuration file simultanuously in order to instantly set up a run and jobs. This can be done by clicking File &gt; Import in the main GUI screen
 
 ----
+##Admin console
+The GUI also comes with an admin console if the user possesses the right privileges (admin rights). This console can be used to :
+<ul>
+<li>Create and delete new users</li>
+<li>Change user privileges</li>
+<li>Manage user runs/processes</li>
+<li>Broadcast system wide operations</li>
+</ul>
+
+![alt text](https://github.com/compomics/pladipus/wiki/Administration_Console.png)<br>
+----
 ##Execution mode
 
 * The execution mode is command line only and has several switches
