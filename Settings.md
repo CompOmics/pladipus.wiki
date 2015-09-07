@@ -2,9 +2,6 @@
 The configuration can be done using the installer. 
 They can also be changed manually, for example when a headless install is required.
 
-* [Pladipus settings](#Pladipus-settings)
-* [Advanced settings](#activemq-settings)
-
 ## Pladipus settings
 
 The configuration file can be found and edited at <br><br>$USER_HOME/.compomics/pladipus/config/network.properties<br><br>
