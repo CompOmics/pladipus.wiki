@@ -1,5 +1,5 @@
 #Manual
-The Pladipus software can run in two modes :
+The Pladipus software can be run in two modes :
 <ul>
     <li>There is the standard management mode, which launches as a graphical user interface that allows for the easy management of data.</li>
     <li>On the other hand, there is the execution mode, worker mode, which executes and draws jobs from the queue.</li>
