@@ -13,4 +13,4 @@ This wiki consists of the following pages:
 
 
 
-<font colour="grey" size=2>The pladipus logo was created by Elodie Adam (elodie.adam@hotmail.be)</font>
+<font colour="grey" size=2>The pladipus logo was created by Elodie Adam</font>
