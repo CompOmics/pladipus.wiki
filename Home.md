@@ -5,7 +5,7 @@ This wiki consists of the following pages:
 * [About: the background and goal of Pladipus](https://github.com/compomics/pladipus/wiki/About)
 * [Manual: extensive howto with screenshots and example usage](https://github.com/compomics/pladipus/wiki/Manual)
 * [Settings: guide to configuring Pladipus](https://github.com/compomics/pladipus/wiki/Settings)
-* [Example Run/Job Configuration: example to illustrate template/configuration interaction](https://github.com/compomics/pladipus/wiki/Example-job-configuration)
+* [Example Run/Job Configuration: example to illustrate templates and the configuration](https://github.com/compomics/pladipus/wiki/Example-job-configuration)
 * [Video Tutorial: a video tutorial on the usage of Pladipus](https://github.com/compomics/pladipus/wiki/Video-Tutorial)
 
 ----
