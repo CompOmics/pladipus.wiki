@@ -1,7 +1,11 @@
 #Welcome to the Pladipus wiki!
-<img src="https://github.com/compomics/pladipus/wiki/pladipus_logo.jpg" width="200"/><br>
+
+<img src="https://github.com/compomics/pladipus/wiki/pladipus_logo.jpg" width="200">
+
 ##Content
+
 This wiki consists of the following pages:
+
 * [About: the background and goal of Pladipus](https://github.com/compomics/pladipus/wiki/About)
 * [Manual: extensive howto with screenshots and example usage](https://github.com/compomics/pladipus/wiki/Manual)
 * [Settings: guide to configuring Pladipus](https://github.com/compomics/pladipus/wiki/Settings)
@@ -13,4 +17,4 @@ This wiki consists of the following pages:
 
 
 
-<font colour="grey" size=2>The pladipus logo was created by Elodie Adam</font>
+<sup><sub>The pladipus logo was created by Elodie Adam</sub></sup>
