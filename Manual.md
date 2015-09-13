@@ -61,7 +61,7 @@ Example: a search is requested using Andromeda, which is not available for Linux
 
 ![alt text](https://github.com/compomics/pladipus/wiki/Run_Creation_Window_preferences.png)
 
-* After clicking "create" an XML file is generated for future use, along with an empty configuration file. The latter is a TSV file Every column represents a parameter, where each row will form a job. An example is available [here](https://github.com/compomics/pladipus/wiki/example_job_configuration)
+* After clicking "create" an XML file is generated for future use, along with an empty configuration file. The latter is a TSV file Every column represents a parameter, where each row will form a job. An example is available [here](https://github.com/compomics/pladipus/wiki/Example-Configuration)
 
 ### Populating a run
 
