@@ -14,6 +14,10 @@ For further details on how to correctly configure pladipus, please consult the [
 
 Please consult the manual on how to install and setup a pladipus network.
 
+----
+
+## Running a Pladipus network
+
 * Start the activeMQ server by double clicking the executable file that was created on your desktop during the installation. Alternatively, you can run the following command : 
 
 `java -jar $USER_HOME/.compomics/pladipus/activeMQ/apache-activemq-5.11.1/bin/activemq.jar start`
@@ -26,7 +30,7 @@ Please consult the manual on how to install and setup a pladipus network.
 
 ----
 
-# Pladipus Demo
+## Pladipus Demo
 
 * A preconfigured setup is available online. In order to launch the run, please download the following files : 
 
