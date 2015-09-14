@@ -1,13 +1,3 @@
-# Pladipus Demo
-
-A preconfigured setup is available online. In order to launch the run, please download the following files : 
-
-*[Example template file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_template.xml)
-
-*[Example job configuration file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_configuration.tsv)
-
-----
-
 ## Installing the framework
 
 Installing Pladipus can be easily done by running the pladipus installer [here](http://genesis.ugent.be/pladipus/download/Pladipus-installer-0.3.0.jar) and follow the on screen messages. 
@@ -30,7 +20,22 @@ Please consult the manual on how to install and setup a pladipus network.
 
 * Verify that the mySQL server is running
 
-* Launch the Pladipus management console by double clicking the generated shortcut on the desktop or by executing the following command : 
+
+* Launch the Pladipus management console by double clicking the generated shortcut on the desktop or by executing the following command
 
 `java -jar $USER_HOME/.compomics/pladipus/Pladipus-execution-0.3.0/Pladipus-execution-0.3.0.jar`
 
+----
+
+# Pladipus Demo
+
+A preconfigured setup is available online. In order to launch the run, please download the following files : 
+
+*[Example template file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_template.xml)
+
+*[Example job configuration file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_configuration.tsv)
+
+
+
+
+----
