@@ -20,22 +20,47 @@ Please consult the manual on how to install and setup a pladipus network.
 
 * Verify that the mySQL server is running
 
+* Launch one or more Pladipus executing instances on the machines that will connect to the Pladipus network. This is done by running the following command on those machines. 
 
-* Launch the Pladipus management console by double clicking the generated shortcut on the desktop or by executing the following command
-
-`java -jar $USER_HOME/.compomics/pladipus/Pladipus-execution-0.3.0/Pladipus-execution-0.3.0.jar`
+`java -jar $USER_HOME/.compomics/pladipus/Pladipus-execution-0.3.0/Pladipus-execution-0.3.0.jar -auto_pull -u [pladipus_user] -p [pladipus_password]`
 
 ----
 
 # Pladipus Demo
 
-A preconfigured setup is available online. In order to launch the run, please download the following files : 
+* A preconfigured setup is available online. In order to launch the run, please download the following files : 
 
-*[Example template file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_template.xml)
+- [Example template file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_template.xml)
 
-*[Example job configuration file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_configuration.tsv)
+- [Example job configuration file](http://genesis.ugent.be/pladipus/examples/sequence_database_search/configuration/example_configuration.tsv)
 
+* Launch the Pladipus management console by double clicking the generated shortcut on the desktop or by executing the following command
 
+`java -jar $USER_HOME/.compomics/pladipus/Pladipus-execution-0.3.0/Pladipus-execution-0.3.0.jar` 
+
+* Log in using the credentials provided by the Pladipus administrator or that was created during the installation
+
+![alt text](https://github.com/compomics/pladipus/wiki/Pladipus_login.png)
+
+* In the main GUI, go to File -> Import Run...
+
+![alt text](https://github.com/compomics/pladipus/wiki/Import_Run_GUI.png)
+
+* Select the template and job configuration files that were downloaded earlier. You can adjust the slider to specify the priority of this run. Click "create" to continue.
+
+![alt text](https://github.com/compomics/pladipus/wiki/Import_Run_GUI_files.png)
+
+* Select the run that has now appeared in the upper section. All the tasks related to this RUN will be loaded.
+
+![alt text](https://github.com/compomics/pladipus/wiki/Run_Selection_GUI.png)
+
+* Right click the selected run. A pop-up menu shows up. Select "Start" to push the tasks onto the queue.
+
+![alt text](https://github.com/compomics/pladipus/wiki/Run_Start.png)
+
+* The jobs should now automatically be distributed to the connected workers. When all tasks are completed, an automatically generated e-mail will be delivered to the user's specified e-mail address.
+
+![alt text](https://github.com/compomics/pladipus/wiki/Run_End.png)
 
 
 ----
