@@ -12,7 +12,7 @@ The MySQL database does offer an excellent installer. The wizard will guide you 
 * Find the MySQL Community Edition
 * Select the MySQL Community Server and continue to download the specific MySQL Installer for your system
 
-<b><u>Note</u></b> : <b>You do not have to create a login on the MySQL website !</b> There is a small link at the bottom of the page saying 'No thanks, just start my download.'
+<b><u>Note</u></b> : You do not have to create a login on the MySQL website ! There is a small link at the bottom of the page saying 'No thanks, just start my download.'
 
 * Double click the .msi installer. If a previous version of MySQL was detected, it will automatically update
 * During the installation, install or upgrade the MySQL server.
