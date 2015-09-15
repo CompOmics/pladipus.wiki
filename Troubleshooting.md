@@ -14,9 +14,9 @@ This error is due to a bug in the MySQL software prior to the 5.5.x versions. Pl
 
 This error can occur on MySQL versions 5.5.x and up. It is commonly solved by adding the following lines into the my.ini file. 
 
-`[mysqld] 
+`[mysqld]`
 
-lower_case_table_names=1 `
+`lower_case_table_names=1`
 
 For more information, please refer to [the MySQL installer manual](http://compomics.github.io/pladipus/wiki/installingmysql.html).
 
