@@ -33,32 +33,3 @@ Property | Definition | Default value
 logging.level | The level output that will be displayed on the console | INFO
 app.classpath | The folder where pladipus steps will be loaded from | $USER_HOME/.compomics/pladipus/external/
 
-## Changing default activeMQ settings
-
-This file can be found at `$USER_HOME/.compomics/pladipus/activeMQ/apache-activemq-5.11.1/conf/activemq.xml`, however all changes made to this configuration have to be made in the [Pladipus Settings](#pladipus-settings) as well.
-
-<font color="red">Do only edit these parameters in case the ports are already in use!!!</font>
-
-### Changing the ActiveMQ port for queues
-
-* Locate the following XML-entry in the config file:
-
-```xml
-<transportConnectors>
-	<transportConnector name="openwire" uri="tcp://localhost:3389?jms.prefetchPolicy.queuePrefetch=1"/>
-</transportConnectors>
-```
-
-* replace **3389** with the new, available and open port of your choice 
-
-### Changing the ActiveMQ port for the jmx management console
-
-* Locate the following XML-entry in the config file:
-
-```xml
-<managementContext>
-	<managementContext connectorPort="1099" createConnector="true"/>
-</managementContext> 
-```
-
-* Replace **1099** with the new, available and open port of your choice 
