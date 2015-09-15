@@ -12,7 +12,7 @@ The MySQL database does offer an excellent installer. The wizard will guide you 
 * Find the MySQL Community Edition
 * Select the MySQL Community Server and continue to download the specific MySQL Installer for your system
 
-Note : <b>You do not have to create a login on the MySQL website !</b> There is a small link at the bottom of the page saying 'No thanks, just start my download.'
+`<b><u>Note</u></b> : <b>You do not have to create a login on the MySQL website !</b> There is a small link at the bottom of the page saying 'No thanks, just start my download.'`
 
 * Double click the .msi installer. If a previous version of MySQL was detected, it will automatically update
 * During the installation, install or upgrade the MySQL server.
@@ -27,7 +27,7 @@ More advanced users may prefer a manual installation, as the user has more contr
 * Download the “Without installer” version.
 * Extract the ZIP file to a destination of your choice and rename the unzipped folder to “mysql”.
 
-Note : MySQL can be installed anywhere on your system. If you want a lightweight installation, you can remove every sub-folder except for bin, data, scripts and share.
+`<b><u>Note</u></b> : MySQL can be installed anywhere on your system. If you want a lightweight installation, you can remove every sub-folder except for bin, data, scripts and share.`
 
 ----
 
@@ -36,13 +36,13 @@ Note : MySQL can be installed anywhere on your system. If you want a lightweight
 * Locate or create the my.ini file in the mysql folder.
 * Add or update the following statements : 
 
-`# The TCP/IP Port the MySQL Server will listen on 
+\# The TCP/IP Port the MySQL Server will listen on 
 port=[insert the port, this is by default 3306] 
 
-# #IP address to bind to. 
-bind-address=[insert IP address of the MySQL server]`
+\# \#IP address to bind to. 
+bind-address=[insert IP address of the MySQL server]
 
-Note : Updating the bind-address is mandatory. It otherwise defaults to localhost, disallowing all access from outside the server
+`<b><u>Note</u></b> : Updating the bind-address is mandatory. It otherwise defaults to localhost, disallowing all access from outside the server`
 
 ----
 
@@ -51,6 +51,8 @@ Note : Updating the bind-address is mandatory. It otherwise defaults to localhos
 * Open a command line window and navigate to the bin folder inside the MySQL folder
 * Launch the following command : 
  `C:\Program Files\MySQL\MySQL Server 5.0\bin\mysqld`
+
+----
 
 ## Stopping the server 
 
