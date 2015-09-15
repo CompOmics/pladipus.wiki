@@ -6,11 +6,13 @@
 
 This wiki consists of the following pages:
 
-* [About: the background and goal of Pladipus](https://github.com/compomics/pladipus/wiki/About)
-* [Manual: extensive howto with screenshots and example usage](https://github.com/compomics/pladipus/wiki/Manual)
-* [Settings: guide to configuring Pladipus](https://github.com/compomics/pladipus/wiki/Settings)
-* [Example Run/Job Configuration: example to illustrate templates and the configuration](https://github.com/compomics/pladipus/wiki/Example-Configuration)
-* [Video Tutorial: a video tutorial on the usage of Pladipus](https://github.com/compomics/pladipus/wiki/Video-Tutorial)
+* [About: the background and goal of Pladipus [VIDEO]](https://github.com/compomics/pladipus/wiki/About)
+* [Installing ActiveMQ: Guide to set up ActiveMQ](https://github.com/compomics/pladipus/wiki/Installing-ActiveMQ)
+* [Installing MySQL: Guide to set up MySQL](https://github.com/compomics/pladipus/wiki/Installing-MySQL)
+* [Installing Pladipus: Guide to set up Pladipus](https://github.com/compomics/pladipus/wiki/Installing-Pladipus)
+* [Pladipus Demo: An example setup of a Pladipus network [VIDEO]](https://github.com/compomics/pladipus/wiki/Pladipus-Demo)
+* [Pladipus Manual : an extensive overview of the functionality in Pladipus](https://github.com/compomics/pladipus/wiki/Pladipus-Manual)
+* [Troubleshooting : A checklist for common problems](https://github.com/compomics/pladipus/wiki/Troubleshooting)
 
 ----
 
