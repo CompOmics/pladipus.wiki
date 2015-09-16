@@ -1,4 +1,4 @@
-#Installing MySQL
+## Installing MySQL
 
 This tutorial will demonstrate how to install MySQL on a Windows machine, but similar versions are also available for Linux.
 
