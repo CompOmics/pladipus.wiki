@@ -51,7 +51,7 @@ bind-address=[0.0.0.0 OR the IP address of the MySQL server]
 ## Starting the server
 
 * Open a command line window and navigate to the bin folder inside the MySQL folder
-* Launch the following command : 
+* Launch the following command: 
  `C:\Program Files\MySQL\MySQL Server 5.0\bin\mysqld`
 
 ----
@@ -59,6 +59,6 @@ bind-address=[0.0.0.0 OR the IP address of the MySQL server]
 ## Stopping the server 
 
 * Open a command line window and navigate to the bin folder inside the MySQL folder
-* Launch the following command : 
+* Launch the following command: 
  `C:\Program Files\MySQL\MySQL Server 5.0\bin\mysqladmin" -u root shutdown`
 
