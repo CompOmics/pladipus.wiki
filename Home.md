@@ -1,8 +1,8 @@
-#Welcome to the Pladipus wiki!
+# Welcome to the Pladipus wiki!
 
 <img src="https://github.com/compomics/pladipus/wiki/pladipus_logo.jpg" width="200">
 
-##Content
+## Content
 
 This wiki consists of the following pages:
 
@@ -16,7 +16,4 @@ This wiki consists of the following pages:
 
 ----
 
-
-
-
-<sup><sub>The pladipus logo was created by Elodie Adam</sub></sup>
+<sub>The pladipus logo was created by Elodie Adam</sub>
