@@ -6,11 +6,11 @@
 
 This wiki consists of the following chapters:
 
-* [About: the background and goal of Pladipus [VIDEO]](https://github.com/compomics/pladipus/wiki/0.-About)
-* [Install: Guidelines to install pladipus](https://github.com/compomics/pladipus/wiki/1.-Installation)
-* [Manual : Documentation to operate Pladipus](https://github.com/compomics/pladipus/wiki/2.-Manual)
-* [Pladipus Demo: An example setup of a Pladipus network [VIDEO]](https://github.com/compomics/pladipus/wiki/Pladipus-Demo)
-* [Pladipus Manual : an extensive overview of the functionality in Pladipus](https://github.com/compomics/pladipus/wiki/Pladipus-Manual)
+* [About: The background and goal of Pladipus [VIDEO]](https://github.com/compomics/pladipus/wiki/0.-About)
+* [Install: Guidelines](https://github.com/compomics/pladipus/wiki/1.-Installation)
+* [Manual : Standard Documentation](https://github.com/compomics/pladipus/wiki/2.-Manual)
+* [Advanced Operations: In depth documentation](https://github.com/compomics/pladipus/wiki/4.-Advanced-Operations)
+* [Tutorial: An example setup](https://github.com/compomics/pladipus/wiki/3.-Tutorial)
 * [Troubleshooting : A checklist for common problems](https://github.com/compomics/pladipus/wiki/Troubleshooting)
 
 ----
