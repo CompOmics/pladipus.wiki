@@ -12,7 +12,7 @@ This wiki consists of the following chapters:
 * [Manual : Standard Documentation](https://github.com/compomics/pladipus/wiki/2.-Manual)
 * [Tutorial: An example setup](https://github.com/compomics/pladipus/wiki/3.-Tutorial)
 * [Advanced Operations: In depth documentation](https://github.com/compomics/pladipus/wiki/4.-Advanced-Operations)
-* [Troubleshooting : A checklist for common problems](https://github.com/compomics/pladipus/wiki/Troubleshooting)
+* [Troubleshooting : A checklist for common problems](https://github.com/compomics/pladipus/wiki/5.-Troubleshooting)
 
 ----
 
