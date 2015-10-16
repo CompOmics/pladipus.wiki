@@ -1,6 +1,6 @@
 # Welcome to the Pladipus wiki!
 
-<img src="https://github.com/compomics/pladipus/wiki/Pladipus_ad.jpg" width="200">
+<img src="https://github.com/compomics/pladipus/wiki/pladipus_logo.jpg" width="200">
 
 ## Content
 
